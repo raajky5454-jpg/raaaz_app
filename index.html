@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Activity - Games</title>
+  <style>
+    :root{
+      --yellow:#f3c237;
+      --card-bg:#fff;
+      --page-bg:#f6f6f8;
+      --muted:#7b7b7b;
+      --shadow: 0 8px 20px rgba(18,18,18,0.06);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{margin:0; background:var(--page-bg); color:#111;}
+    .header{
+      background: linear-gradient(90deg,var(--yellow) 0%, #f1b92d 100%);
+      color:#111; padding:18px 16px; border-bottom-left-radius:18px;
+      border-bottom-right-radius:18px; display:flex; align-items:center; gap:12px;
+    }
+    .logo-circle{width:48px; height:48px; border-radius:50%; background:#fff; display:flex; align-items:center; justify-content:center; font-weight:700;}
+    .head-title{font-size:18px; font-weight:700;}
+    .container{padding:18px;}
+    .recent{background:var(--card-bg); border-radius:14px; padding:16px; box-shadow:var(--shadow); margin-bottom:14px;}
+    .tabs{display:flex; gap:10px; margin:10px 0 18px;}
+    .tab{background:#fff;padding:8px 14px;border-radius:20px;box-shadow:var(--shadow);color:var(--muted);}
+    .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px;}
+    .card{background:var(--card-bg); border-radius:12px; overflow:hidden; box-shadow:var(--shadow); padding-bottom:14px;}
+    .card .art{height:120px; background:#eee; display:flex; align-items:center; justify-content:center;}
+    .card img{width:100%; height:100%; object-fit:cover; display:block;}
+    .card .title{padding:12px 14px 6px; font-weight:700;}
+    .badge{display:inline-block; margin-left:14px; background:var(--yellow); color:#111; padding:6px 10px; border-radius:20px; font-weight:700;}
+    /* big bottom nav */
+    .bottom-nav{position:fixed; left:50%; transform:translateX(-50%); bottom:12px; width:92%; max-width:720px; background:rgba(255,255,255,0.95); border-radius:32px; padding:12px 16px; box-shadow:0 12px 30px rgba(0,0,0,0.08); display:flex; justify-content:space-between; align-items:center;}
+    .nav-item{font-size:14px; color:var(--muted); text-align:center;}
+    .go-btn{background:var(--yellow); width:68px; height:68px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; box-shadow:0 8px 20px rgba(0,0,0,0.12); margin-top:-34px;}
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo-circle">BD</div>
+    <div>
+      <div class="head-title">BDG999</div>
+      <div style="font-size:12px; color:rgba(0,0,0,0.55)">Welcome back — Activity</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="recent">
+      <strong>Recent Activity</strong><br>
+      Deposit + ₹500 · 2025-11-01 12:34<br>
+      Play - Aviator - ₹100 · 2025-11-01 12:40
+    </div>
+
+    <div class="tabs">
+      <div class="tab">All</div>
+      <div class="tab">Lottery</div>
+      <div class="tab">Original</div>
+      <div class="tab">Slots</div>
+    </div>
+
+    <div class="grid">
+      <!-- CARD 1 - Aviator -->
+      <div class="card">
+        <div class="art">
+          <!-- ==== Option A: simple file path (recommended while developing) ==== -->
+          <!-- <img src="images/aviator.png" alt="Aviator"> -->
+
+          <!-- ==== Option B: data-uri (paste your base64 string after the comma) ==== -->
+          <!-- Example: src="data:image/png;base64,iVBORw0KGgoAAAANS..." -->
+          <img src="images/aviator.png" alt="Aviator">
+        </div>
+        <div class="title">Aviator <span class="badge">RTP 96.9%</span></div>
+      </div>
+
+      <!-- CARD 2 - Chicken Road -->
+      <div class="card">
+        <div class="art">
+          <img src="images/chicken.png" alt="Chicken Road">
+        </div>
+        <div class="title">Chicken Road 2 <span class="badge">RTP 96.7%</span></div>
+      </div>
+
+      <!-- CARD 3 - Vortex -->
+      <div class="card">
+        <div class="art">
+          <img src="images/vortex.png" alt="Vortex">
+        </div>
+        <div class="title">Vortex <span class="badge">RTP 96.7%</span></div>
+      </div>
+
+      <!-- CARD 4 - Cricket -->
+      <div class="card">
+        <div class="art">
+          <img src="images/cricket.png" alt="Cricket">
+        </div>
+        <div class="title">Cricket <span class="badge">RTP 96.7%</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <div class="nav-item">🏠<br>Home</div>
+    <div class="nav-item">⏱️<br>Activity</div>
+    <div class="go-btn">GO</div>
+    <div class="nav-item">💰<br>Promotion</div>
+    <div class="nav-item">👤<br>Account</div>
+  </div>
+</body>
+</html>
